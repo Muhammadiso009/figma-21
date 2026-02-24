@@ -1,0 +1,242 @@
+nav h1 {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  color: rgb(0, 0, 0);
+  line-height: 24px;
+  letter-spacing: 3%;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 47px 135px;
+}
+nav .linklar {
+  display: flex;
+  gap: 47px;
+  align-items: center;
+}
+nav .linklar a {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+nav form {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+nav form input {
+  padding: 10px 20px;
+  padding-right: 70px;
+  border-radius: 4px;
+  border: none;
+  background: rgb(245, 245, 245);
+}
+
+section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 135px;
+}
+section .linklar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+section .linklar a {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  color: rgb(0, 0, 0);
+  line-height: 21px;
+  letter-spacing: 0%;
+}
+section h1 {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 36px;
+  color: rgb(0, 0, 0);
+  line-height: 30px;
+  letter-spacing: 4%;
+}
+section form {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+section form .inp p {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+section form .inp input {
+  width: 470px;
+  height: 50px;
+  border-radius: 4px;
+  background: rgb(245, 245, 245);
+  border: none;
+}
+section form .tex {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+section form .tex p {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+section .yakka h6 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  color: rgb(250, 250, 250);
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+section .yakka .bb {
+  border: none;
+  border-radius: 4px;
+  padding: 16px 48px;
+  background: rgb(219, 68, 68);
+}
+section .yakka {
+  width: 527px;
+  height: 600px;
+  top: 433px;
+  left: 778px;
+  gap: 32px;
+}
+section .yakka .box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+section .yakka .box p {
+  align-items: center;
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+section .yakka .box .img {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+section .yakka .inp {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+section .yakka input {
+  padding: 16px 24px;
+  padding-right: 164px;
+  background: none;
+  border: 1px solid rgb(0, 0, 0);
+}
+
+footer {
+  background: rgb(0, 0, 0);
+  padding: 80px 135px;
+}
+footer .beshlik {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+footer .beshlik .box h1 {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  color: rgb(250, 250, 250);
+  line-height: 24px;
+  letter-spacing: 3%;
+}
+footer .beshlik .box h2 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  color: rgb(250, 250, 250);
+  line-height: 28px;
+  letter-spacing: 0%;
+}
+footer .beshlik .box p {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  color: rgb(250, 250, 250);
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+footer .beshlik .box input {
+  border-radius: 4px;
+  padding: 12px 16px;
+  background: none;
+  border: 1.5px solid rgb(250, 250, 250);
+}
+footer .beshlik .box .link {
+  display: flex;
+  gap: 8px;
+}
+footer .beshlik .box .icon {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+footer .centr {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+footer .centr span {
+  font-family: Poppins;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  color: rgb(73, 57, 57);
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  background: rgb(255, 255, 255);
+}
+
+a {
+  text-decoration: none;
+}
+
+/*# sourceMappingURL=index.css.map */
